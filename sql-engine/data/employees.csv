@@ -1,0 +1,9 @@
+id,name,dept_id,salary,city
+1,Alice,1,120000,Detroit
+2,Bob,2,85000,Chicago
+3,Carol,1,135000,Detroit
+4,Dan,3,70000,Austin
+5,Eve,2,95000,Detroit
+6,Frank,,60000,Chicago
+7,Grace,1,110000,Austin
+8,Heidi,3,,Detroit
